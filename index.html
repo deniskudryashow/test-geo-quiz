@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geo Quiz</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header class="quiz-header">
+            <h1>Geo Master</h1>
+            <div class="score-container">
+                <span>Score: <span id="score">0</span></span>
+            </div>
+        </header>
+
+        <main class="quiz-content">
+            <div class="question-card">
+                <h2 id="question-text">Loading question...</h2>
+            </div>
+            
+            <div class="options-grid" id="options-container">
+                <!-- Options will be injected here -->
+                <button class="option-btn">Option 1</button>
+                <button class="option-btn">Option 2</button>
+                <button class="option-btn">Option 3</button>
+                <button class="option-btn">Option 4</button>
+            </div>
+        </main>
+        
+        <footer class="progress-footer">
+            <div class="progress-bar-bg">
+                <div class="progress-bar-fill" id="progress-bar"></div>
+            </div>
+            <p>Question <span id="current-question-num">1</span> / <span id="total-questions">10</span></p>
+        </footer>
+    </div>
+
+    <!-- Game Over Modal -->
+    <div id="game-over-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>Game Over</h2>
+            <p>Oops! That was incorrect.</p>
+            <p class="final-score">Your Score: <span id="final-score">0</span></p>
+            <button id="restart-btn" class="primary-btn">Try Again</button>
+        </div>
+    </div>
+
+    <!-- Victory Modal -->
+    <div id="victory-modal" class="modal hidden">
+        <div class="modal-content victory">
+            <h2>You Won!</h2>
+            <p>Amazing geography skills!</p>
+            <p class="final-score">Perfect Score!</p>
+            <button id="play-again-btn" class="primary-btn">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
